@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/** From Colorffy dark theme generator */
+@theme {
+  /** Theme primary colors */
+  --color-primary-a0: #607ce7;
+  --color-primary-a10: #6e8aeb;
+  --color-primary-a20: #7d97ee;
+  --color-primary-a30: #8ca4f1;
+  --color-primary-a40: #9cb2f4;
+  --color-primary-a50: #acbff6;
+
+  /** Theme surface colors */
+  --color-surface-a0: #121212;
+  --color-surface-a10: #252525;
+  --color-surface-a20: #393939;
+  --color-surface-a30: #4f4f4f;
+  --color-surface-a40: #666;
+  --color-surface-a50: #7d7d7d;
+
+  /** Theme tonal surface colors */
+  --color-surface-tonal-a0: #191c24;
+  --color-surface-tonal-a10: #2c2f36;
+  --color-surface-tonal-a20: #40434a;
+  --color-surface-tonal-a30: #55585e;
+  --color-surface-tonal-a40: #6b6d73;
+  --color-surface-tonal-a50: #828489;
+
+  /** Success colors */
+  --color-success-a0: #22946e;
+  --color-success-a10: #5ba989;
+  --color-success-a20: #86bfa6;
+
+  /** Warning colors */
+  --color-warning-a0: #a87a2a;
+  --color-warning-a10: #ba945a;
+  --color-warning-a20: #cbae84;
+
+  /** Danger colors */
+  --color-danger-a0: #9c2121;
+  --color-danger-a10: #b4544c;
+  --color-danger-a20: #ca7f77;
+
+  /** Info colors */
+  --color-info-a0: #21498a;
+  --color-info-a10: #4b6ca2;
+  --color-info-a20: #7590ba;
+}

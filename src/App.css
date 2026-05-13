@@ -1,0 +1,6 @@
+.responsive-image {
+  width: 100%;      /* shrink with container/window */
+  max-width: 640px; /* never grow beyond original/intended size */
+  height: auto;     /* preserve aspect ratio */
+  display: block;
+}
